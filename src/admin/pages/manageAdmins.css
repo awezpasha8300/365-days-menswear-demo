@@ -1,0 +1,143 @@
+
+.manage-admins-page {
+  padding: 25px;
+  color: #f4f0e8;
+}
+
+.manage-admins-page > h2 {
+  color: #d6b875;
+  font-size: 27px;
+  margin-bottom: 7px;
+}
+
+.manage-admins-page > p {
+  color: #999;
+  margin-bottom: 25px;
+}
+
+.manage-admin-form,
+.manage-admin-list {
+  background: #191919;
+  border: 1px solid #34302a;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.manage-admin-form h3,
+.manage-admin-list h3 {
+  color: #d6b875;
+  margin-bottom: 22px;
+}
+
+.manage-admin-form label {
+  display: block;
+  color: #ccc;
+  font-size: 13px;
+  margin: 16px 0 8px;
+}
+
+.manage-admin-form input,
+.manage-admin-form select {
+  width: 100%;
+  padding: 13px;
+  background: #242424;
+  border: 1px solid #444;
+  border-radius: 7px;
+  color: white;
+  outline: none;
+}
+
+.manage-admin-form input:focus,
+.manage-admin-form select:focus {
+  border-color: #d6b875;
+}
+
+.manage-admin-form > button {
+  margin-top: 22px;
+  padding: 13px 22px;
+  border: none;
+  border-radius: 6px;
+  background: #c5a568;
+  color: #17130d;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.manage-admin-form > button:disabled {
+  opacity: 0.6;
+}
+
+.manage-admin-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 0;
+  border-bottom: 1px solid #343434;
+}
+
+.manage-admin-card h4 {
+  color: #eee;
+  margin-bottom: 5px;
+}
+
+.manage-admin-card p,
+.manage-admin-card small {
+  color: #999;
+  margin-bottom: 6px;
+}
+
+.admin-active,
+.admin-inactive {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 6px 9px;
+  border-radius: 5px;
+  margin-top: 9px;
+}
+
+.admin-active {
+  background: #193d2b;
+  color: #80d9a5;
+}
+
+.admin-inactive {
+  background: #49391c;
+  color: #e8c47c;
+}
+
+.manage-admin-card > button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-deactivate {
+  background: #743d3d;
+  color: white;
+}
+
+.admin-activate {
+  background: #c5a568;
+  color: #17130d;
+}
+
+@media (max-width: 600px) {
+  .manage-admins-page {
+    padding: 12px;
+  }
+
+  .manage-admin-form,
+  .manage-admin-list {
+    padding: 16px;
+  }
+
+  .manage-admin-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

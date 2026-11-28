@@ -1,0 +1,140 @@
+
+.reviews-admin {
+  padding: 25px;
+  color: #f4f0e8;
+}
+
+.reviews-admin > h2 {
+  color: #d6b875;
+  font-size: 27px;
+  margin-bottom: 7px;
+}
+
+.reviews-admin > p {
+  color: #999;
+  margin-bottom: 25px;
+}
+
+.reviews-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.reviews-summary > div {
+  background: #191919;
+  border: 1px solid #34302a;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.reviews-summary span {
+  color: #aaa;
+  font-size: 13px;
+}
+
+.reviews-summary h3 {
+  color: #d6b875;
+  font-size: 27px;
+  margin-top: 10px;
+}
+
+.review-admin-card {
+  background: #191919;
+  border: 1px solid #34302a;
+  border-radius: 10px;
+  padding: 22px;
+  margin-bottom: 16px;
+}
+
+.review-admin-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.review-admin-top h3 {
+  color: #eee;
+  margin-bottom: 5px;
+}
+
+.review-admin-top small,
+.review-admin-card > small {
+  color: #999;
+}
+
+.review-approved,
+.review-pending {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 7px 10px;
+  border-radius: 5px;
+}
+
+.review-approved {
+  background: #193d2b;
+  color: #80d9a5;
+}
+
+.review-pending {
+  background: #49391c;
+  color: #e8c47c;
+}
+
+.review-stars {
+  color: #d6b875;
+  font-size: 20px;
+  margin: 14px 0;
+}
+
+.review-admin-card > p {
+  color: #ccc;
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.review-admin-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+  flex-wrap: wrap;
+}
+
+.review-admin-actions button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  background: #c5a568;
+  color: #17130d;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.review-admin-actions .review-delete {
+  background: #743d3d;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .reviews-admin {
+    padding: 12px;
+  }
+
+  .reviews-summary {
+    gap: 8px;
+  }
+
+  .reviews-summary > div {
+    padding: 12px;
+  }
+
+  .reviews-summary h3 {
+    font-size: 22px;
+  }
+
+  .review-admin-card {
+    padding: 15px;
+  }
+}

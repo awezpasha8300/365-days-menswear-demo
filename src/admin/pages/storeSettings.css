@@ -1,0 +1,89 @@
+
+.store-settings-page {
+  padding: 25px;
+  color: #f4f0e8;
+}
+
+.store-settings-page > h2 {
+  color: #d6b875;
+  font-size: 27px;
+  margin-bottom: 7px;
+}
+
+.store-settings-page > p {
+  color: #999;
+  margin-bottom: 25px;
+}
+
+.store-settings-form {
+  background: #191919;
+  border: 1px solid #34302a;
+  border-radius: 12px;
+  padding: 25px;
+  max-width: 850px;
+}
+
+.store-settings-form h3 {
+  color: #d6b875;
+  margin-bottom: 20px;
+}
+
+.store-settings-form label {
+  display: block;
+  color: #ccc;
+  font-size: 13px;
+  margin: 17px 0 8px;
+}
+
+.store-settings-form input,
+.store-settings-form textarea {
+  width: 100%;
+  padding: 13px;
+  background: #242424;
+  border: 1px solid #444;
+  border-radius: 7px;
+  color: white;
+  outline: none;
+  font: inherit;
+}
+
+.store-settings-form input:focus,
+.store-settings-form textarea:focus {
+  border-color: #d6b875;
+}
+
+.store-settings-form textarea {
+  min-height: 85px;
+  resize: vertical;
+}
+
+.store-settings-divider {
+  height: 1px;
+  background: #343434;
+  margin: 28px 0;
+}
+
+.store-settings-form > button {
+  margin-top: 25px;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 6px;
+  background: #c5a568;
+  color: #17130d;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.store-settings-form > button:disabled {
+  opacity: 0.6;
+}
+
+@media (max-width: 600px) {
+  .store-settings-page {
+    padding: 12px;
+  }
+
+  .store-settings-form {
+    padding: 16px;
+  }
+}
