@@ -212,6 +212,7 @@ function App() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [searchTerm, setSearchTerm] = useState("");
+  const [, setIsZoomed] = useState(false);
 
   const cartCount = cartItems.reduce(
     (total, item) => total + item.quantity,
