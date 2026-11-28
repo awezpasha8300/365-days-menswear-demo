@@ -19,6 +19,7 @@ app.use(cors({
   origin: [
     "http://localhost:5173",
     "https://365-days-menswear-demo-nlsy-rosy.vercel.app",
+    "https://365-days-menswear-demo.vercel.app",
   ],
 }));
 
