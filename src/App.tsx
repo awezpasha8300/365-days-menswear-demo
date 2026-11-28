@@ -202,7 +202,6 @@ function App() {
   const [customerReviews, setCustomerReviews] = useState<
     { name: string; rating: number; text: string }[]
   >([]);
-  const [isZoomed, setIsZoomed] = useState(false);
   const [deliveryPincode, setDeliveryPincode] = useState("");
   const [communityName, setCommunityName] = useState("");
   const [communityPhone, setCommunityPhone] = useState("");
