@@ -26,7 +26,7 @@ export default function Analytics() {
         const token = localStorage.getItem("adminToken");
 
         const response = await fetch(
-          "http://localhost:5000/api/admin/analytics/overview",
+          `${import.meta.env.VITE_API_URL}/api/admin/analytics/overview`,
           {
             headers: {
               Authorization: `Bearer ${token}`,

@@ -36,7 +36,7 @@ export default function Homepage() {
     const fetchSections = async () => {
         try {
             const response = await fetch(
-                "http://localhost:5000/api/admin/homepage",
+                `${import.meta.env.VITE_API_URL}/api/admin/homepage`,
                 { headers: { Authorization: `Bearer ${token}` } }
             );
             const data = await response.json();
@@ -60,7 +60,7 @@ export default function Homepage() {
 
         try {
             const response = await fetch(
-                "http://localhost:5000/api/admin/homepage/upload-image",
+                `${import.meta.env.VITE_API_URL}/api/admin/homepage/upload-image`,
                 {
                     method: "POST",
                     headers: {
@@ -91,7 +91,7 @@ export default function Homepage() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/admin/homepage${editingId ? `/${editingId}` : ""}`,
+                `${import.meta.env.VITE_API_URL}/api/admin/homepage${editingId ? `/${editingId}` : ""}`,
                 {
                     method: editingId ? "PUT" : "POST",
                     headers: {
@@ -137,7 +137,7 @@ export default function Homepage() {
         if (!window.confirm("Delete this homepage section?")) return;
 
         const response = await fetch(
-            `http://localhost:5000/api/admin/homepage/${id}`,
+            `${import.meta.env.VITE_API_URL}/api/admin/homepage/${id}`,
             {
                 method: "DELETE",
                 headers: { Authorization: `Bearer ${token}` },

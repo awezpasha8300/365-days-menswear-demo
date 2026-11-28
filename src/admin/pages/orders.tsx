@@ -23,7 +23,7 @@ export default function Orders() {
 
   const loadOrders = async () => {
     try {
-      const res = await fetch("http://localhost:5000/api/admin/orders", {
+      const res = await fetch(`${import.meta.env.VITE_API_URL}/api/admin/orders`, {
         headers: { Authorization: `Bearer ${token}` },
       });
       const data = await res.json();
@@ -47,7 +47,7 @@ export default function Orders() {
   const updateStatus = async (id: number, status: string) => {
     try {
       const res = await fetch(
-        `http://localhost:5000/api/admin/orders/${id}/status`,
+        `${import.meta.env.VITE_API_URL}/api/admin/orders/${id}/status`,
         {
           method: "PATCH",
           headers: {

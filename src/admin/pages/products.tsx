@@ -49,7 +49,7 @@ export default function Products() {
   const fetchProducts = async () => {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/admin/products",
+        `${import.meta.env.VITE_API_URL}/api/admin/products`,
         { headers: { Authorization: `Bearer ${token}` } }
       );
       const data = await response.json();
@@ -100,7 +100,7 @@ export default function Products() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/admin/products/${id}`,
+        `${import.meta.env.VITE_API_URL}/api/admin/products/${id}`,
         {
           method: "DELETE",
           headers: { Authorization: `Bearer ${token}` },
@@ -146,7 +146,7 @@ export default function Products() {
         images.forEach((image) => formData.append("images", image));
 
         const uploadResponse = await fetch(
-          "http://localhost:5000/api/admin/products/upload-images",
+          `${import.meta.env.VITE_API_URL}/api/admin/products/upload-images`,
           {
             method: "POST",
             headers: { Authorization: `Bearer ${token}` },
@@ -161,8 +161,8 @@ export default function Products() {
 
       const response = await fetch(
         editingId
-          ? `http://localhost:5000/api/admin/products/${editingId}`
-          : "http://localhost:5000/api/admin/products",
+          ? `${import.meta.env.VITE_API_URL}/api/admin/products/${editingId}`
+          : `${import.meta.env.VITE_API_URL}/api/admin/products`,
         {
           method: editingId ? "PUT" : "POST",
           headers: {

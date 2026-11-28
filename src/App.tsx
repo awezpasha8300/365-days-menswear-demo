@@ -46,7 +46,7 @@ function App() {
   useEffect(() => {
     const fetchCategories = async () => {
       try {
-        const response = await fetch("http://localhost:5000/api/categories");
+        const response = await fetch(`${import.meta.env.VITE_API_URL}/api/categories`);
         const data = await response.json();
 
         if (response.ok && data.success) {
@@ -91,7 +91,7 @@ function App() {
       localStorage.setItem("365_visitor_id", visitorId);
     }
 
-    fetch("http://localhost:5000/api/analytics/track", {
+    fetch(`${import.meta.env.VITE_API_URL}/api/analytics/track`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -121,7 +121,7 @@ function App() {
 
     if (!visitorId) return;
 
-    fetch("http://localhost:5000/api/analytics/track", {
+    fetch(`${import.meta.env.VITE_API_URL}/api/analytics/track`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -157,7 +157,7 @@ function App() {
       setProductsLoading(true);
 
       try {
-        const response = await fetch("http://localhost:5000/api/products");
+        const response = await fetch(`${import.meta.env.VITE_API_URL}/api/products`);
         const data = await response.json();
 
         if (!response.ok) {
@@ -256,7 +256,7 @@ function App() {
   useEffect(() => {
     const fetchHeroContent = async () => {
       try {
-        const response = await fetch("http://localhost:5000/api/homepage");
+        const response = await fetch(`${import.meta.env.VITE_API_URL}/api/homepage`);
         const data = await response.json();
 
         if (response.ok && data.success) {
@@ -293,7 +293,7 @@ function App() {
     const fetchStoreSettings = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/store-settings"
+          `${import.meta.env.VITE_API_URL}/api/store-settings`
         );
 
         const data = await response.json();

@@ -26,7 +26,7 @@ export default function Categories() {
   const loadCategories = async () => {
     try {
       const res = await fetch(
-        "http://localhost:5000/api/admin/categories",
+        `${import.meta.env.VITE_API_URL}/api/admin/categories`,
         {
           headers: { Authorization: `Bearer ${token}` },
         }
@@ -78,7 +78,7 @@ export default function Categories() {
     formData.append("image", image);
 
     const res = await fetch(
-      "http://localhost:5000/api/admin/categories/upload-image",
+      `${import.meta.env.VITE_API_URL}/api/admin/categories/upload-image`,
       {
         method: "POST",
         headers: {
@@ -115,8 +115,8 @@ export default function Categories() {
 
       const res = await fetch(
         editing
-          ? `http://localhost:5000/api/admin/categories/${editing.id}`
-          : "http://localhost:5000/api/admin/categories",
+          ? `${import.meta.env.VITE_API_URL}/api/admin/categories/${editing.id}`
+          : `${import.meta.env.VITE_API_URL}/api/admin/categories`,
         {
           method: editing ? "PUT" : "POST",
           headers: {
@@ -167,7 +167,7 @@ export default function Categories() {
     if (!window.confirm("Remove this category?")) return;
 
     const res = await fetch(
-      `http://localhost:5000/api/admin/categories/${id}`,
+      `${import.meta.env.VITE_API_URL}/api/admin/categories/${id}`,
       {
         method: "DELETE",
         headers: { Authorization: `Bearer ${token}` },

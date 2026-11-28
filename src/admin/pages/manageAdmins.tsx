@@ -28,7 +28,7 @@ export default function ManageAdmins() {
   const fetchAdmins = async () => {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/admin/admins",
+        `${import.meta.env.VITE_API_URL}/api/admin/admins`,
         { headers: { Authorization: `Bearer ${token}` } }
       );
 
@@ -62,7 +62,7 @@ export default function ManageAdmins() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/admin/create",
+        `${import.meta.env.VITE_API_URL}/api/admin/create`,
         {
           method: "POST",
           headers: {
@@ -98,7 +98,7 @@ export default function ManageAdmins() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/admin/admins/${admin.id}/status`,
+        `${import.meta.env.VITE_API_URL}/api/admin/admins/${admin.id}/status`,
         {
           method: "PATCH",
           headers: {

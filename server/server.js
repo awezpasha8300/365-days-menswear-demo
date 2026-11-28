@@ -16,7 +16,10 @@ const categoryRoutes = require("./routes/categoryRoutes");
 
 // Middleware
 app.use(cors({
-  origin: "http://localhost:5173",
+  origin: [
+    "http://localhost:5173",
+    "https://365-days-menswear-demo-nlsy-rosy.vercel.app",
+  ],
 }));
 
 app.use(express.json());

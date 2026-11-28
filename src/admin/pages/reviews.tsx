@@ -21,7 +21,7 @@ export default function Reviews() {
   const fetchReviews = async () => {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/admin/reviews",
+        `${import.meta.env.VITE_API_URL}/api/admin/reviews`,
         {
           headers: { Authorization: `Bearer ${token}` },
         }
@@ -45,7 +45,7 @@ export default function Reviews() {
 
   const updateApproval = async (id: number, is_approved: boolean) => {
     const response = await fetch(
-      `http://localhost:5000/api/admin/reviews/${id}/approval`,
+      `${import.meta.env.VITE_API_URL}/api/admin/reviews/${id}/approval`,
       {
         method: "PATCH",
         headers: {
@@ -69,7 +69,7 @@ export default function Reviews() {
     if (!window.confirm("Permanently delete this review?")) return;
 
     const response = await fetch(
-      `http://localhost:5000/api/admin/reviews/${id}`,
+      `${import.meta.env.VITE_API_URL}/api/admin/reviews/${id}`,
       {
         method: "DELETE",
         headers: { Authorization: `Bearer ${token}` },

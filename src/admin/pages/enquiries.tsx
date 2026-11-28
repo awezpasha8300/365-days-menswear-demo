@@ -24,7 +24,7 @@ export default function Enquiries() {
   const loadEnquiries = async () => {
     try {
       const res = await fetch(
-        "http://localhost:5000/api/admin/enquiries",
+        `${import.meta.env.VITE_API_URL}/api/admin/enquiries`,
         {
           headers: { Authorization: `Bearer ${token}` },
         }
@@ -51,7 +51,7 @@ export default function Enquiries() {
   const updateStatus = async (id: number, status: string) => {
     try {
       const res = await fetch(
-        `http://localhost:5000/api/admin/enquiries/${id}/status`,
+        `${import.meta.env.VITE_API_URL}/api/admin/enquiries/${id}/status`,
         {
           method: "PATCH",
           headers: {

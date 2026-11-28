@@ -33,7 +33,7 @@ export default function StoreSettings() {
     const fetchSettings = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/admin/store-settings",
+          `${import.meta.env.VITE_API_URL}/api/admin/store-settings`,
           { headers: { Authorization: `Bearer ${token}` } }
         );
 
@@ -62,7 +62,7 @@ export default function StoreSettings() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/admin/store-settings",
+        `${import.meta.env.VITE_API_URL}/api/admin/store-settings`,
         {
           method: "PUT",
           headers: {

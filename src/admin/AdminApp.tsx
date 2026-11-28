@@ -41,7 +41,7 @@ export default function AdminApp() {
   const [isChecking, setIsChecking] = useState(true);
   const [isAuthenticated, setIsAuthenticated] = useState(false);
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
-  
+
 
   // VERIFY ADMIN SESSION
   useEffect(() => {
@@ -55,7 +55,7 @@ export default function AdminApp() {
 
       try {
         const response = await fetch(
-          "http://localhost:5000/api/auth/me",
+          `${import.meta.env.VITE_API_URL}/api/auth/me`,
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -96,7 +96,7 @@ export default function AdminApp() {
         const token = localStorage.getItem("adminToken");
 
         const response = await fetch(
-          "http://localhost:5000/api/admin/stats",
+          `${import.meta.env.VITE_API_URL}/api/admin/stats`,
           {
             headers: {
               Authorization: `Bearer ${token}`,
